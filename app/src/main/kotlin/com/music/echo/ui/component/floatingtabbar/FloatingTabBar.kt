@@ -40,6 +40,7 @@ import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.Indication
 import androidx.compose.foundation.LocalIndication
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
@@ -484,6 +485,7 @@ private fun SharedTransitionScope.InlineTab(
         )
         .shadow(shape = shapes.tabBarShape, elevation = elevations.inlineElevation)
         .background(color = colors.backgroundColor, shape = shapes.tabBarShape)
+        .border(0.5.dp, Color.White.copy(alpha = 0.14f), shapes.tabBarShape)
         .clip(shapes.tabBarShape)
         .then(tabBarContentModifier)
         .combinedClickable(
@@ -539,6 +541,7 @@ private fun SharedTransitionScope.InlineStandaloneTab(
         )
         .shadow(shape = shapes.standaloneTabShape, elevation = elevations.inlineElevation)
         .background(color = colors.backgroundColor, shape = shapes.standaloneTabShape)
+        .border(0.5.dp, Color.White.copy(alpha = 0.14f), shapes.standaloneTabShape)
         .clip(shapes.standaloneTabShape)
         .then(tabBarContentModifier)
         .combinedClickable(
@@ -747,6 +750,7 @@ private fun SharedTransitionScope.ExpandedTabs(
         )
         .shadow(shape = shapes.tabBarShape, elevation = elevations.expandedElevation)
         .background(color = colors.backgroundColor, shape = shapes.tabBarShape)
+        .border(0.5.dp, Color.White.copy(alpha = 0.14f), shapes.tabBarShape)
         .clip(shapes.tabBarShape)
         .then(tabBarContentModifier)
         .padding(sizes.tabBarContentPadding)
@@ -759,7 +763,8 @@ private fun SharedTransitionScope.ExpandedTabs(
           .width(animatedWidth)
           .height(52.dp)
           .clip(shapes.tabShape)
-          .background(androidx.compose.ui.graphics.Color.White.copy(alpha = 0.25f)),
+          .background(Color(0xFF2B0F6B))
+          .border(0.5.dp, Color(0xFFB9A4FF).copy(alpha = 0.6f), shapes.tabShape),
       )
     }
 
@@ -845,6 +850,7 @@ private fun SharedTransitionScope.ExpandedStandaloneTab(
         )
         .shadow(shape = shapes.standaloneTabShape, elevation = elevations.expandedElevation)
         .background(color = colors.backgroundColor, shape = shapes.standaloneTabShape)
+        .border(0.5.dp, Color.White.copy(alpha = 0.14f), shapes.standaloneTabShape)
         .clip(shapes.standaloneTabShape)
         .then(tabBarContentModifier)
         .combinedClickable(
