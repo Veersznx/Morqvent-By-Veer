@@ -4,6 +4,8 @@ import android.graphics.Bitmap
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.ColorScheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
@@ -64,34 +66,11 @@ fun morqventTheme(
       }
     }
 
-  val useSystemDynamicColor =
-    !isMonochrome &&
-      (themeColor == DefaultThemeColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S)
-
-  val baseColorScheme =
-    if (isMonochrome) {
-      val dynamicMono =
-        rememberDynamicColorScheme(
-          seedColor = Color(0xFF808080),
-          isDark = darkTheme,
-          specVersion = ColorSpec.SpecVersion.SPEC_2025,
-          style = PaletteStyle.Monochrome,
-        )
-      remember(dynamicMono) { dynamicMono.toGrayscaleColorScheme() }
-    } else if (useSystemDynamicColor) {
-      if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
-    } else {
-      rememberDynamicColorScheme(
-        seedColor = themeColor,
-        isDark = darkTheme,
-        specVersion = ColorSpec.SpecVersion.SPEC_2025,
-        style = PaletteStyle.TonalSpot,
-      )
-    }
+  val baseColorScheme = if (darkTheme) MorqventDarkColors else MorqventLightColors
 
   val colorScheme =
     remember(baseColorScheme, pureBlack, darkTheme, isMonochrome) {
-      if (darkTheme && pureBlack) {
+      if (darkTheme) {
         baseColorScheme.pureBlack(true)
       } else {
         baseColorScheme
@@ -200,3 +179,83 @@ val ColorSaver =
 
     override fun SaverScope.save(value: Color): Int = value.toArgb()
   }
+
+private val MorqventDarkColors =
+  darkColorScheme(
+    primary = Color.White,
+    onPrimary = Color.Black,
+    primaryContainer = Color(0xFF2B0F6B),
+    onPrimaryContainer = Color.White,
+    secondary = Color(0xFFD0D0D0),
+    onSecondary = Color.Black,
+    secondaryContainer = Color(0xFF2B0F6B),
+    onSecondaryContainer = Color.White,
+    tertiary = Color(0xFFB9A4FF),
+    onTertiary = Color(0xFF1B0A4A),
+    tertiaryContainer = Color(0xFF35187F),
+    onTertiaryContainer = Color(0xFFE6DEFF),
+    background = Color.Black,
+    onBackground = Color(0xFFF2F2F2),
+    surface = Color.Black,
+    onSurface = Color(0xFFF2F2F2),
+    surfaceVariant = Color(0xFF1C1C1C),
+    onSurfaceVariant = Color(0xFFA8A8A8),
+    surfaceTint = Color.White,
+    inverseSurface = Color(0xFFF2F2F2),
+    inverseOnSurface = Color(0xFF111111),
+    inversePrimary = Color.Black,
+    outline = Color(0xFF5A5A5A),
+    outlineVariant = Color(0xFF2E2E2E),
+    error = Color(0xFFFF5449),
+    onError = Color.Black,
+    errorContainer = Color(0xFF3A1A18),
+    onErrorContainer = Color(0xFFFFB4AB),
+    scrim = Color.Black,
+    surfaceBright = Color(0xFF2A2A2A),
+    surfaceDim = Color.Black,
+    surfaceContainerLowest = Color.Black,
+    surfaceContainerLow = Color(0xFF0C0C0C),
+    surfaceContainer = Color(0xFF141414),
+    surfaceContainerHigh = Color(0xFF1B1B1B),
+    surfaceContainerHighest = Color(0xFF222222),
+  )
+
+private val MorqventLightColors =
+  lightColorScheme(
+    primary = Color.Black,
+    onPrimary = Color.White,
+    primaryContainer = Color(0xFFE6DEFF),
+    onPrimaryContainer = Color(0xFF2B0F6B),
+    secondary = Color(0xFF3C3C3C),
+    onSecondary = Color.White,
+    secondaryContainer = Color(0xFFE6DEFF),
+    onSecondaryContainer = Color(0xFF2B0F6B),
+    tertiary = Color(0xFF2B0F6B),
+    onTertiary = Color.White,
+    tertiaryContainer = Color(0xFFD6CAFF),
+    onTertiaryContainer = Color(0xFF1B0A4A),
+    background = Color(0xFFFAFAFA),
+    onBackground = Color(0xFF0B0B0B),
+    surface = Color(0xFFFAFAFA),
+    onSurface = Color(0xFF0B0B0B),
+    surfaceVariant = Color(0xFFEFEFEF),
+    onSurfaceVariant = Color(0xFF5A5A5A),
+    surfaceTint = Color.Black,
+    inverseSurface = Color(0xFF111111),
+    inverseOnSurface = Color(0xFFF2F2F2),
+    inversePrimary = Color(0xFFB9A4FF),
+    outline = Color(0xFF8A8A8A),
+    outlineVariant = Color(0xFFD8D8D8),
+    error = Color(0xFFB3261E),
+    onError = Color.White,
+    errorContainer = Color(0xFFF9DEDC),
+    onErrorContainer = Color(0xFF410E0B),
+    scrim = Color.Black,
+    surfaceBright = Color.White,
+    surfaceDim = Color(0xFFE6E6E6),
+    surfaceContainerLowest = Color.White,
+    surfaceContainerLow = Color(0xFFF5F5F5),
+    surfaceContainer = Color(0xFFF0F0F0),
+    surfaceContainerHigh = Color(0xFFEAEAEA),
+    surfaceContainerHighest = Color(0xFFE4E4E4),
+  )
