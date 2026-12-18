@@ -934,7 +934,7 @@ class LanSyncManager private constructor(private val appContext: Context) {
                 peerMap[id]
                   ?: LanPeer(
                     id = id,
-                    name = obj.optString("deviceName").ifBlank { "Echo Desktop" },
+                    name = obj.optString("deviceName").ifBlank { "Morqvent Desktop" },
                     platform = obj.optString("platform", "desktop"),
                     host =
                       obj.optString("host").ifBlank {

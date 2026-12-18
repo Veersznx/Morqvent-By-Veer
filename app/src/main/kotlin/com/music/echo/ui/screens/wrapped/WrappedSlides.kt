@@ -234,7 +234,7 @@ internal fun IntroTrackSlide(
 
     SlideColumn {
       Column {
-        Kicker("ECHO WRAPPED  ·  ${data.yearLabel.uppercase()}", palette, clock)
+        Kicker("MORQVENT WRAPPED  ·  ${data.yearLabel.uppercase()}", palette, clock)
         Spacer(Modifier.height(10.dp))
         Headline(
           listOf("Where your" to false, "sound" to true, "began." to false),
@@ -1195,7 +1195,7 @@ internal fun TopPlaylistsSlide(
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
           Text("No saved playlists spun yet", style = displayStyle(20.sp, 800), color = palette.ink)
           Text(
-            "Save or build mixes in your library — Echo will track every replay right here next Wrapped.",
+            "Save or build mixes in your library — Morqvent will track every replay right here next Wrapped.",
             style = bodyStyle(14.sp),
             color = palette.muted,
           )

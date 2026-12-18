@@ -172,7 +172,7 @@ internal fun WrappedShareCard(
       }
       Spacer(Modifier.height(dims.d(12)))
       Text(
-        "ECHO MUSIC  ·  ${data.yearLabel.uppercase()} WRAPPED",
+        "MORQVENT  ·  ${data.yearLabel.uppercase()} WRAPPED",
         style = labelStyle(dims.s(7f), 700),
         color = theme.composeSecondary.copy(alpha = 0.8f),
         modifier = Modifier.fillMaxWidth(),
@@ -694,7 +694,7 @@ private fun SlideHighlightLayout(
         )
       WrappedSlideKind.TIME_MACHINE ->
         QuadPoster(
-          "ECHO TIME MACHINE",
+          "MORQVENT TIME MACHINE",
           "Since ${data.timeMachine.memberSinceLabel}",
           data.timeMachine.growthLabel,
           data.timeMachine.years.takeLast(4).map {
@@ -734,11 +734,11 @@ private fun SlideHighlightLayout(
         QuadPoster(
           "THANK YOU",
           data.thankYouNote.topArtistName,
-          "and Echo creators",
+          "and Morqvent creators",
           listOf(
             data.thankYouNote.artistMessage,
             data.thankYouNote.topPodcastShowName?.let { "Host shoutout: $it" }
-              ?: "Here's to next year on Echo!",
+              ?: "Here's to next year on Morqvent!",
           ),
         )
       WrappedSlideKind.ARTIST_TRADING_CARDS -> {
@@ -767,7 +767,7 @@ private fun SlideHighlightLayout(
       }
       WrappedSlideKind.SUMMARY_POSTER ->
         QuadPoster(
-          "ECHO WRAPPED ${data.yearLabel}",
+          "MORQVENT WRAPPED ${data.yearLabel}",
           data.topSong?.title ?: "-",
           data.topArtist?.title ?: "-",
           listOf(

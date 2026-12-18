@@ -2,7 +2,7 @@
 package com.morqvent.app.widget
 
 /**
- * AppWidgetProvider for Echo Adaptive Player (2-in-1 widget: compact controls that expands to show
+ * AppWidgetProvider for Morqvent Adaptive Player (2-in-1 widget: compact controls that expands to show
  * upcoming songs queue).
  */
 class MorqventAdaptiveWidgetReceiver : MusicWidgetReceiver()

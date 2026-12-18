@@ -150,7 +150,7 @@ constructor(
       val profile =
         SavedEQProfile(
           id = "morqvent_tuning",
-          name = "Echo Tuning",
+          name = "Morqvent Tuning",
           deviceModel = "Equalizer",
           bands = bands,
           preamp = 0.0,

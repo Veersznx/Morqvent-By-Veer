@@ -16,7 +16,7 @@ data class PickedLyrics(val fileName: String, val text: String, val lineCount: I
 
 /**
  * Reads local lyrics or subtitle files (.lrc, .srt, .vtt, .ttml, .txt) and normalizes them into
- * LRC / plain text ready for Echo's LyricsEntity.
+ * LRC / plain text ready for Morqvent's LyricsEntity.
  */
 object LyricsFileReader {
   private const val MAX_BYTES = 1_000_000

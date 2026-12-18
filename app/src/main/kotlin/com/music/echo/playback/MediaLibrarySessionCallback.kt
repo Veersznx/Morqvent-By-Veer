@@ -428,7 +428,7 @@ constructor(
    * Handles playback resumption requests (Android Auto / Automotive OS reconnect).
    *
    * Previously this always returned a never-completing future, so opening Android Auto never
-   * started Echo and the user had to open the app manually. Now, when the
+   * started Morqvent and the user had to open the app manually. Now, when the
    * [AutoplayOnAutomotiveConnectKey] setting is on and the caller is an automotive controller, the
    * current player queue (restored from disk with playWhenReady=false) is offered back so Auto can
    * resume it without manual taps. Every other case keeps the old never-completing behavior so

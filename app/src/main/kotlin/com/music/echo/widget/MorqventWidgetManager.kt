@@ -137,7 +137,7 @@ constructor(
       }
     }
 
-    // 1. Echo Modern Flow (4x2)
+    // 1. Morqvent Modern Flow (4x2)
     val modernComponent = ComponentName(context, MorqventModernWidgetReceiver::class.java)
     val modernWidgetIds = appWidgetManager.getAppWidgetIds(modernComponent)
     if (modernWidgetIds.isNotEmpty()) {
@@ -157,7 +157,7 @@ constructor(
       }
     }
 
-    // 3. Echo Compact Glow (2x2)
+    // 3. Morqvent Compact Glow (2x2)
     val squareComponent = ComponentName(context, MorqventSquareWidgetReceiver::class.java)
     val squareWidgetIds = appWidgetManager.getAppWidgetIds(squareComponent)
     if (squareWidgetIds.isNotEmpty()) {
@@ -174,7 +174,7 @@ constructor(
       }
     }
 
-    // 4. Echo Showcase Card (4x4)
+    // 4. Morqvent Showcase Card (4x4)
     val showcaseComponent = ComponentName(context, MorqventShowcaseWidgetReceiver::class.java)
     val showcaseWidgetIds = appWidgetManager.getAppWidgetIds(showcaseComponent)
     if (showcaseWidgetIds.isNotEmpty()) {
@@ -194,7 +194,7 @@ constructor(
       }
     }
 
-    // 5. Echo Slim Pill Strip (4x1)
+    // 5. Morqvent Slim Pill Strip (4x1)
     val slimComponent = ComponentName(context, MorqventSlimWidgetReceiver::class.java)
     val slimWidgetIds = appWidgetManager.getAppWidgetIds(slimComponent)
     if (slimWidgetIds.isNotEmpty()) {
@@ -222,7 +222,7 @@ constructor(
     val vinylDisc = createVinylDiscBitmap(cachedAlbumArt, vinylAngle, 320, false)
     val vintageVinylDisc = createVinylDiscBitmap(cachedAlbumArt, vinylAngle, 260, true)
 
-    // 6. Echo Vinyl Square (2x2 / 3x3)
+    // 6. Morqvent Vinyl Square (2x2 / 3x3)
     val vinylComponent = ComponentName(context, MorqventVinylWidgetReceiver::class.java)
     val vinylWidgetIds = appWidgetManager.getAppWidgetIds(vinylComponent)
     if (vinylWidgetIds.isNotEmpty()) {
@@ -242,7 +242,7 @@ constructor(
       }
     }
 
-    // 8. Echo Vintage Turntable (4x2)
+    // 8. Morqvent Vintage Turntable (4x2)
     val vintageComponent = ComponentName(context, MorqventVintageWidgetReceiver::class.java)
     val vintageWidgetIds = appWidgetManager.getAppWidgetIds(vintageComponent)
     if (vintageWidgetIds.isNotEmpty()) {
@@ -261,7 +261,7 @@ constructor(
       }
     }
 
-    // 9. Echo Adaptive Player (2-in-1 Compact to Expanded Queue)
+    // 9. Morqvent Adaptive Player (2-in-1 Compact to Expanded Queue)
     val adaptiveComponent = ComponentName(context, MorqventAdaptiveWidgetReceiver::class.java)
     val adaptiveWidgetIds = appWidgetManager.getAppWidgetIds(adaptiveComponent)
     if (adaptiveWidgetIds.isNotEmpty()) {

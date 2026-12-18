@@ -524,7 +524,7 @@ object WrappedAnalytics {
   }
 
   /**
-   * Resolves a Spotify-style "Listening Place" vibe from genres, listening hours, and Echo's region
+   * Resolves a Spotify-style "Listening Place" vibe from genres, listening hours, and Morqvent's region
    * settings (explicitly documenting why real GPS history is not claimed).
    */
   fun resolveListeningPlace(
@@ -533,7 +533,7 @@ object WrappedAnalytics {
     countryName: String?,
   ): ListeningPlaceProfile {
     val genreText = topGenres.joinToString(" ") { it.name.lowercase() }
-    val regionLabel = countryName?.takeIf { it.isNotBlank() } ?: "Echo Global Rotation"
+    val regionLabel = countryName?.takeIf { it.isNotBlank() } ?: "Morqvent Global Rotation"
 
     val (placeName, vibeTagline, description, atmosphere) =
       when {

@@ -28,7 +28,7 @@ data class ExtraStreamResult(
 
 /**
  * Built-in extra audio sources adapted from Mochy Music's JioSaavn and Monochrome modules.
- * Uses Echo's OkHttp + kotlinx.serialization stack with no external account required.
+ * Uses Morqvent's OkHttp + kotlinx.serialization stack with no external account required.
  */
 object ExtraAudioSources {
   private val json = Json { ignoreUnknownKeys = true }
